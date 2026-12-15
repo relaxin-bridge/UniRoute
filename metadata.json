@@ -1,0 +1,8 @@
+{
+  "name": "UniRouter VPN — Панель роутерной сборки",
+  "description": "Единый GitHub-проект и конфигуратор VPN для всех роутеров (VLESS Reality, AmneziaWG, WireGuard, Hysteria2) с генератором .conf и экспортируемым репозиторием.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
